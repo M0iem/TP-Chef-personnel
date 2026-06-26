@@ -1,0 +1,44 @@
+{
+  "user_preferences": {
+    "favorite_cuisines": [
+      "   What's your favorite cuisine? Italian"
+    ],
+    "dietary_restrictions": [],
+    "allergies": [
+      "   Any allergy? dairy"
+    ],
+    "disliked_ingredients": [],
+    "past_recipes": []
+  },
+  "conversation_history": [
+    {
+      "timestamp": "2026-06-26T11:13:38.062532",
+      "ingredients": [
+        "chicken",
+        "tomatoes",
+        "garlic",
+        "onion"
+      ],
+      "suggestions": []
+    },
+    {
+      "timestamp": "2026-06-26T11:14:06.634849",
+      "ingredients": [
+        "pasta",
+        "tomatoes",
+        "basil"
+      ],
+      "suggestions": []
+    },
+    {
+      "timestamp": "2026-06-26T11:17:06.657005",
+      "ingredients": [
+        "chicken",
+        "tomatoes",
+        "garlic",
+        "onion"
+      ],
+      "suggestions": []
+    }
+  ]
+}
